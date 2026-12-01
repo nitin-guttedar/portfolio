@@ -1,92 +1,625 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8"
-<meta name="viewpoint" content="width=device-width, initial-scale=1.0">
-       <title>Document</title>
-       <link rel="stylesheet" href="sty.css">
-       
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Nitin Guttedar — Software Engineer specializing in React Native, Cross-Platform Mobile Development, Hospitality SaaS (Aavasa PMS), and Web Delivery."
+  />
+  <title>Nitin Guttedar — Software Engineer & Product Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-       <div class="user">
-       <img src="photo.jpg">
-       <h5 class="nm">Nitin M Guttedar</h5>
-       <p class="jb">Student</p>
-       </div>
-       <nav class="nv">
-          <ul>
-             <li><a href="#Details">Details</a></li>
-             <li><a href="#Education">Education</a></li>
-             <li><a href="#Technical Skills">Technical Skills</a></li>
-             <li><a href="#Project">Project</a></li>
-          </ul>
-       </nav>
-    </header>
-    <section class="Details" id="Details">
-        <h1 class="heading"><span>Details About Me</span></h1>
-        <div class="Row">
-        <div class="det">
-             <h3><span>Name: </span>Nitin M Guttedar</h3>
-             <h3><span>Age: </span>22</h3>
-             <h3><span>Gender: </span>Male</h3>
-             <h3><span>Email: </span>nitinguttedar2000@gmail.com</h3>
-             <h3><span>Phone_no: </span>9113533015</h3>    
-        </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Nitin Guttedar Home">
+        <span class="brand-mark">NG</span>
+        <span class="brand-text">Nitin Guttedar</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#flagship">Aavasa PMS</a>
+        <a href="#works">Delivered Works</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire / Connect</a>
+
+        <button
+          class="icon-btn mobile-toggle"
+          id="mobileToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
     </div>
-    </section>
-<section class="Education" id="Education">
-    <h1 class="title"><span>Education</span></h1><br><br><br>
-    <table>
-        <tr>
-            <th>Course</th>
-            <th>Name of the institude</th>
-            <th>University</th>
-            <th>Percentage/CGPA</th>
-        </tr>
-        <tr>
-            <td>SSLC</td>
-            <td>Shahbaaz English Medium School</td>
-            <td> State Board</td>
-            <td>83</td>
-        </tr>
-        <tr>
-            <td>Puc</td>
-            <td>Sarvajna PU College of Science</td>
-            <td>State Board</td>
-            <td>71</td>
-        </tr>
-        <tr>
-            <td>BE</td>
-            <td>PDA College of Engineering</td>
-            <td>VTU</td>
-            <td>8.19</td>
-        </tr>
-    </table>
-</section>
-<br><br><br><br><br><br>
-<section class="Technical Skills" id="Technical Skills">
-    <h1 class="head"><span>Technical Skills</span></h1>
-    <div>
-    <ul id="lis">
-        <li>Java</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>SQL</li>
-    </ul>
-</div>
-</section>
-<section class="Project" id="Project">
-    <h1 class="heading"><span>Project</span></h1>
-    <div class="Row">
-        <div class="det">
-    
-    <h3><span>Title: </span>Implementation of Linear Data Structure</h3>
-    <h3><span>Description: </span>Creating a UI For Implementation of Linear Data Structure.
-                                    </h3>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            <span>3.6+ Years Shipping Production Apps &amp; Web Platforms</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building high-craft <span class="text-gradient">mobile apps</span>, SaaS systems &amp; client web platforms.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Nitin Guttedar</strong>, a Software Engineer specializing in
+            <strong>React Native &amp; Cross-Platform Mobile Development</strong> (iOS &amp; Android),
+            custom native modules, and end-to-end web &amp; hospitality software delivery — including my
+            own in-house <strong>Aavasa Hotel PMS &amp; OTA Channel Manager</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#works" class="btn btn-primary">
+              <span>Explore Delivered Works</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#flagship" class="btn btn-secondary">View Aavasa PMS</a>
+          </div>
+
+          <div class="hero-meta-links">
+            <a href="https://github.com/nitinguttedar" target="_blank" rel="noopener noreferrer" class="meta-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>github.com/nitinguttedar</span>
+            </a>
+            <a href="https://www.linkedin.com/in/nitin-guttedar" target="_blank" rel="noopener noreferrer" class="meta-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              <span>linkedin.com/in/nitin-guttedar</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <div class="profile-header">
+            <div class="avatar-monogram" aria-hidden="true">NG</div>
+            <div>
+              <h2 class="profile-name">Nitin Guttedar</h2>
+              <p class="profile-role">Software Engineer • React Native &amp; Web Systems</p>
+              <p class="profile-location">Kalaburagi, Karnataka, India</p>
             </div>
-</div>
-</section>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-box">
+              <span class="stat-value">3.6+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">7+</span>
+              <span class="stat-label">Delivered Client Sites</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Enterprise Mobile Apps</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">1</span>
+              <span class="stat-label">In-House PMS SaaS</span>
+            </div>
+          </div>
+
+          <div class="focus-strip">
+            <span class="focus-label">Core Focus</span>
+            <div class="focus-tags">
+              <span>React Native (New Arch)</span>
+              <span>TypeScript</span>
+              <span>Redux Toolkit</span>
+              <span>Hotel PMS &amp; OTA Sync</span>
+              <span>Web Delivery</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- In-House Flagship Product: Aavasa -->
+    <section class="section" id="flagship">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">In-House Software Product</span>
+          <h2 class="section-title">Aavasa — Hotel Management PMS &amp; OTA Channel Manager</h2>
+          <p class="section-desc">
+            Owned and engineered in-house as a dedicated hospitality operations platform unifying property management and online travel agency distribution.
+          </p>
+        </div>
+
+        <div class="flagship-card reveal">
+          <div class="flagship-content">
+            <div class="flagship-badges">
+              <span class="badge badge-accent">In-House Product</span>
+              <span class="badge">Hotel Management PMS</span>
+              <span class="badge">OTA Channel Manager</span>
+            </div>
+
+            <h3>Built for end-to-end hotel &amp; resort operations</h3>
+            <p>
+              <strong>Aavasa</strong> is my proprietary in-house Property Management System (PMS) paired with an integrated
+              <strong>OTA Channel Manager</strong>, designed to centralize room inventory, reservations, front-desk workflows,
+              and multi-channel rate distribution across OTAs from a single control plane.
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Unified Property Management System for front-desk, room allocation, check-in/out &amp; billing</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Integrated OTA Channel Manager for synchronized room availability and rate updates</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Real-time reservation tracking and operational visibility for hospitality teams</span>
+              </li>
+            </ul>
+
+            <div class="flagship-actions">
+              <a href="http://aavasa.co.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Visit aavasa.co.in</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="flagship-visual" aria-hidden="true">
+            <div class="pms-window">
+              <div class="pms-topbar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="pms-url">aavasa.co.in — PMS &amp; Channel Console</span>
+              </div>
+              <div class="pms-body">
+                <div class="pms-metric-row">
+                  <div class="pms-mini-card">
+                    <span class="mini-label">Module</span>
+                    <strong class="mini-val">Front Desk PMS</strong>
+                  </div>
+                  <div class="pms-mini-card">
+                    <span class="mini-label">Sync Engine</span>
+                    <strong class="mini-val">OTA Channels</strong>
+                  </div>
+                </div>
+                <div class="pms-pipeline">
+                  <div class="pipeline-node">Room Inventory &amp; Rates</div>
+                  <div class="pipeline-arrow">⇄</div>
+                  <div class="pipeline-node accent">Aavasa Core Engine</div>
+                  <div class="pipeline-arrow">⇄</div>
+                  <div class="pipeline-node">Live OTA Distribution</div>
+                </div>
+                <div class="pms-tags">
+                  <span>Reservations</span>
+                  <span>Folio &amp; Billing</span>
+                  <span>Rate Parity</span>
+                  <span>Multi-Property Ready</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivered Works & Enterprise Projects -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="eyebrow">Portfolio Showcase</span>
+            <h2 class="section-title">Delivered Works &amp; Production Systems</h2>
+            <p class="section-desc">
+              Production client websites delivered across healthcare, hospitality, wellness, events, and education — alongside enterprise iOS &amp; Android platforms.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All (10)</button>
+            <button class="filter-btn" type="button" data-filter="client">Delivered Client Works (7)</button>
+            <button class="filter-btn" type="button" data-filter="mobile">Enterprise Mobile Apps (3)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Delivered Client Work 1 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Wellness &amp; Spa • Client Delivery</span>
+              <a href="https://www.walnutspabidar.in/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit Walnut Spa Bidar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>Walnut Spa Bidar</h3>
+            <p>
+              Delivered a responsive hospitality &amp; wellness web presence for Walnut Spa in Bidar, showcasing Thai therapies, herbal treatments, hydrotherapy, and direct appointment discovery.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">walnutspabidar.in</span>
+              <a href="https://www.walnutspabidar.in/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 2 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Wellness &amp; Spa • Client Delivery</span>
+              <a href="https://www.whitestonespa.com/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit White Stone Spa">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>White Stone Spa</h3>
+            <p>
+              Crafted an editorial wellness website for White Stone Spa highlighting aromatherapy, couple spa experiences, hydro-thermal sessions, and branch service details.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">whitestonespa.com</span>
+              <a href="https://www.whitestonespa.com/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 3 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Events &amp; Decor • Client Delivery</span>
+              <a href="https://www.weddingsbyharsha.com/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit Weddings by Harsha">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>Weddings by Harsha</h3>
+            <p>
+              Built a visual portfolio and inquiry platform for a Bengaluru &amp; Mysuru full-service wedding planning, event management, and custom decor studio.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">weddingsbyharsha.com</span>
+              <a href="https://www.weddingsbyharsha.com/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 4 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Healthcare • Client Delivery</span>
+              <a href="https://www.gunjigavihospital.com/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit Gunjigavi Hospital">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>Gunjigavi Multispeciality Hospital</h3>
+            <p>
+              Designed and delivered the official healthcare web platform for Gunjigavi Hospital, organizing multi-speciality departments, 24x7 emergency care, and patient access.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">gunjigavihospital.com</span>
+              <a href="https://www.gunjigavihospital.com/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 5 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Diagnostics &amp; Labs • Client Delivery</span>
+              <a href="https://www.sampoornadiagnostic.com/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit Sampoorna Diagnostic">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>Sampoorna Diagnostic</h3>
+            <p>
+              Delivered a clean medical diagnostics website featuring lab testing services, imaging capabilities, and patient-first navigation for diagnostic center inquiries.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">sampoornadiagnostic.com</span>
+              <a href="https://www.sampoornadiagnostic.com/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 6 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Hospitality &amp; Resort • Client Delivery</span>
+              <a href="https://www.shivanandivista.com/" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit Shivanandi Vista">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>Shivanandi Vista</h3>
+            <p>
+              Developed the digital presence for Shivanandi Vista, a hospitality property near Bengaluru International Airport showcasing stays, amenities, and guest bookings.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">shivanandivista.com</span>
+              <a href="https://www.shivanandivista.com/" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Delivered Client Work 7 -->
+          <article class="project-card reveal" data-category="client">
+            <div class="project-top">
+              <span class="project-cat">Training &amp; Mobility • Client Delivery</span>
+              <a href="https://www.newananddrivingschool.com/#home" target="_blank" rel="noopener noreferrer" class="ext-link" aria-label="Visit New Anand Driving School">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+                </svg>
+              </a>
+            </div>
+            <h3>New Anand Driving School</h3>
+            <p>
+              Built the official website for New Anand Motor Driving School (est. 1985), presenting structured driving courses, private practice tracks, and student enrollment info.
+            </p>
+            <div class="project-footer">
+              <span class="domain-chip">newananddrivingschool.com</span>
+              <a href="https://www.newananddrivingschool.com/#home" target="_blank" rel="noopener noreferrer" class="card-link">Live Site →</a>
+            </div>
+          </article>
+
+          <!-- Enterprise Mobile App 1 -->
+          <article class="project-card project-card-mobile reveal" data-category="mobile">
+            <div class="project-top">
+              <span class="project-cat">Enterprise Mobile App • Google Play &amp; App Store</span>
+              <span class="platform-badge">iOS &amp; Android</span>
+            </div>
+            <h3>JSSAHER OEP — Enterprise E-Learning</h3>
+            <p>
+              Scalable cross-platform e-learning platform serving thousands of JSSAHER students. Built auth flows, dynamic course rendering, deep-linked navigation, paginated REST APIs, and image/content caching with zero post-release critical bugs.
+            </p>
+            <div class="tech-pills">
+              <span>React Native</span>
+              <span>TypeScript</span>
+              <span>Redux Toolkit</span>
+              <span>React Navigation</span>
+              <span>Axios</span>
+            </div>
+          </article>
+
+          <!-- Enterprise Mobile App 2 -->
+          <article class="project-card project-card-mobile reveal" data-category="mobile">
+            <div class="project-top">
+              <span class="project-cat">Enterprise Mobile App • Google Play &amp; App Store</span>
+              <span class="platform-badge">iOS &amp; Android</span>
+            </div>
+            <h3>Saksham Pro (ICICI) — Learning Platform</h3>
+            <p>
+              Learner-facing enterprise training application with multi-step course workflows, refactored REST API integration patterns for faster load times, compliant secure data handling, and reusable Redux Toolkit-backed UI components.
+            </p>
+            <div class="tech-pills">
+              <span>React Native</span>
+              <span>Redux Toolkit</span>
+              <span>RESTful APIs</span>
+              <span>Axios</span>
+              <span>React Navigation</span>
+            </div>
+          </article>
+
+          <!-- Enterprise Mobile App 3 -->
+          <article class="project-card project-card-mobile reveal" data-category="mobile">
+            <div class="project-top">
+              <span class="project-cat">Medical LMS • JeevaRaksha Trust</span>
+              <span class="platform-badge">iOS &amp; Android</span>
+            </div>
+            <h3>JeevaRaksha — Emergency Care Platform</h3>
+            <p>
+              Cross-platform medical education &amp; assessment app with dual-role AWS Cognito/Amplify auth, multi-format LMS player (CloudFront MP4, YouTube, Vimeo, PDFs), live BCLS/ACLS exam scoring, Razorpay checkout, and on-device PDF reports.
+            </p>
+            <div class="tech-pills">
+              <span>React Native</span>
+              <span>TypeScript</span>
+              <span>AWS Cognito</span>
+              <span>CloudFront</span>
+              <span>Razorpay</span>
+              <span>Redux Persist</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">
+            Production toolkit spanning mobile native bridges, modern frontend state, cloud APIs, and release automation.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span>TypeScript</span>
+              <span>JavaScript (ES6+)</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Mobile Development</h3>
+            <div class="skill-tags">
+              <span>React Native (CLI &amp; Expo)</span>
+              <span>New Architecture (Fabric, TurboModules, Codegen)</span>
+              <span>iOS Development</span>
+              <span>Android Development</span>
+              <span>React Navigation</span>
+              <span>Deep Linking</span>
+              <span>Custom Native Modules</span>
+              <span>Offline-First &amp; SQLite</span>
+              <span>Push Notifications</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Frontend &amp; State Management</h3>
+            <div class="skill-tags">
+              <span>React.js</span>
+              <span>Redux &amp; Redux Toolkit</span>
+              <span>Redux Persist</span>
+              <span>Context API</span>
+              <span>React Hooks</span>
+              <span>Tailwind CSS</span>
+              <span>Styled Components</span>
+              <span>Responsive UI</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>API, Cloud &amp; Payments</h3>
+            <div class="skill-tags">
+              <span>RESTful APIs</span>
+              <span>Axios &amp; Fetch API</span>
+              <span>Async/Await</span>
+              <span>OAuth 2.0 &amp; JWT</span>
+              <span>AWS Amplify</span>
+              <span>AWS Cognito</span>
+              <span>Amazon CloudFront</span>
+              <span>Razorpay Gateway</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>DevOps &amp; Release Engineering</h3>
+            <div class="skill-tags">
+              <span>Git &amp; GitHub</span>
+              <span>CI/CD Pipelines</span>
+              <span>App Store Connect</span>
+              <span>Google Play Console</span>
+              <span>Code Signing</span>
+              <span>Gradle &amp; CocoaPods</span>
+              <span>Semantic Versioning</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Tooling &amp; Quality</h3>
+            <div class="skill-tags">
+              <span>Android Studio &amp; Xcode</span>
+              <span>VS Code &amp; Figma</span>
+              <span>Hermes &amp; Flipper</span>
+              <span>Postman &amp; Jira</span>
+              <span>Unit &amp; Regression Testing</span>
+              <span>Performance Profiling</span>
+              <span>Crash Analytics</span>
+              <span>AI-Assisted Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">Let’s Work Together</span>
+            <h2 class="section-title">Open to Mobile Engineering, SaaS &amp; Web Collaborations</h2>
+            <p>
+              Whether you need a production React Native application, custom native integrations, a high-converting business website, or hospitality software powered by Aavasa PMS — reach out directly.
+            </p>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-val-row">
+                <a href="mailto:nitinguttedar2000@gmail.com">nitinguttedar2000@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="nitinguttedar2000@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Phone / WhatsApp</span>
+              <div class="contact-val-row">
+                <a href="tel:+919113533015">+91 91135 33015</a>
+                <button type="button" class="copy-btn" data-copy="+91 91135 33015">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-plain">Kalaburagi, Karnataka, India</span>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/nitin-guttedar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn</a>
+              <a href="https://github.com/nitinguttedar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              <a href="http://aavasa.co.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Aavasa PMS</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Nitin Guttedar. Crafted with precision.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
